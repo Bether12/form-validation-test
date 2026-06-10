@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Form</title>
+</head>
+<body>
+    <h1>Will you be able to submit the form?</h1>
+    <h2>Give it a go!</h2>
+    <form novalidate>
+        <div class="field">
+            <label for="email">Email:</label>
+            <input type="email" name="email" pattern="\w+@gmail.com" required>
+        </div>
+        <div class="field">
+            <label for="country">Country:</label>
+            <input type="text" name="country" id="country" list="countries"
+            pattern="[Ff]rance|[Cc]uba|[Jj]apan" required>
+            <datalist id="countries">
+                <option value="France">France</option>
+                <option value="Cuba">Cuba</option>
+                <option value="Japan">Japan</option>
+            </datalist>
+        </div>
+        <div class="field">
+            <label for="postal">Postal Code:</label>
+            <input type="text" name="postal" required>
+        </div>
+        <div class="field">
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password" 
+            pattern="((?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*(_|\*|\.)).{8,15})" required>
+        </div>
+        <div class="field">
+            <label for="confirm-pass">Confirm Password:</label>
+            <input type="password" name="confirm-pass" id="confirm-pass" required>
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+    <script src="./script.js"></script>
+</body>
+</html>
